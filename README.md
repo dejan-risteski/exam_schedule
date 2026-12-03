@@ -15,3 +15,15 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+
+# Распоред за испити
+
+Лабораториска вежба 1, Flutter. Индекс: 242004
+
+## Screenshots
+
+### Почетен екран
+![Home](screenshots/home.png)
+
+### Детален преглед
+![Detail](screenshots/detail.png)
