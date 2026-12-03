@@ -23,7 +23,8 @@ samples, guidance on mobile development, and a full API reference.
 ## Screenshots
 
 ### Почетен екран
-![Home](screenshots/home.png)
+![Home](lib/screenshots/home.png)
 
 ### Детален преглед
-![Detail](screenshots/detail.png)
+![Detail1](lib/screenshots/details_1.png)
+![Detail2](lib/screenshots/details_2.png)
